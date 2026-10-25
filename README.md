@@ -13,9 +13,6 @@ $ whoami
 > Prev JPMC, Aereos
 ```
 
-## tunes
-<img src="https://novatorem-peter-phi-trans-projects.vercel.app/api/orchestrator?background_color=auto" alt="Spotify">
-
 ## tech stack
 
 **Languages**
